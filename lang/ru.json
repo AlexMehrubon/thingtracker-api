@@ -1,0 +1,20 @@
+{
+    "Incorrect password": "Неверный пароль",
+    "Login success": "Успешный вход",
+    "User registered successfully": "Успешная регистрация",
+    "User not found": "Пользователь не найден",
+    "The email field is required": "Email обязателен для заполнения",
+    "Please enter a valid email address": "Пожалуйста, введите действительный адрес электронной почты",
+    "The password field is required": "Пароль обязателен для заполнения",
+    "The password must be at least :min characters": "Пароль должен содержать не менее :min символов",
+    "The name field is required": "Имя обязательно для заполнения",
+    "The name must be a string": "Имя должно быть строкой",
+    "The name may not be greater than :max characters": "Имя не должно превышать :max символов",
+    "The email must be a string": "Email должен быть строкой",
+    "The email may not be greater than :max characters": "Email не должен превышать :max символов",
+    "The email has already been taken": "Этот email уже занят",
+    "This email is already taken": "Этот email уже занят",
+    "The password must be a string": "Пароль должен быть строкой",
+    "Password confirmation is required": "Подтверждение пароля обязательно",
+    "Password confirmation does not match": "Подтверждение пароля не совпадает"
+}
